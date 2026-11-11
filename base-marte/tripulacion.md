@@ -1,4 +1,6 @@
 # Tripulacion
 
 1 .Vera (comandante)
-Omar (ingeniero)
+2 .Omar (ingeniero)
+3 .Larisa (medico)
+4. Nieves (geologa)
