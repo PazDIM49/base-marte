@@ -1,6 +1,6 @@
 # Tripulacion
 
-1 .Vera (Jefe de la mision)
+1 .Vera (capitan y Jefe de la mision)
 2 .Omar (ingeniero)
 3 .Larisa (medico)
 4. Nieves (geologa)
