@@ -1,3 +1,6 @@
+#este es un comentario
 logs
 .env
 build
+*.log
+*.tmp
